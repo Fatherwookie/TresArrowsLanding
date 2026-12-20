@@ -1,0 +1,114 @@
+:root {
+  --accent: #F6A65A;       /* light orange */
+  --accent-dark: #B45309;  /* darker orange for text/links (AA contrast on white) */
+  --ink: #1F2933;
+  --muted: #5B6670;
+  --bg: #FFFFFF;
+  --bg-soft: #FFF7EE;
+}
+
+* { box-sizing: border-box; }
+
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: linear-gradient(180deg, var(--bg) 0%, var(--bg-soft) 100%);
+  border-top: 6px solid var(--accent);
+  line-height: 1.6;
+}
+
+.site-header {
+  padding: 28px clamp(20px, 5vw, 56px);
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.125rem;
+  letter-spacing: 0.02em;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px clamp(20px, 5vw, 56px) 72px;
+}
+
+.hero {
+  max-width: 640px;
+  text-align: center;
+}
+
+.tag {
+  display: inline-block;
+  margin: 0 0 20px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--ink);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: clamp(2.25rem, 6vw, 3.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.lede {
+  margin: 0 auto;
+  max-width: 34em;
+  font-size: clamp(1.0625rem, 2.2vw, 1.25rem);
+  color: var(--muted);
+}
+
+.rule {
+  width: 64px;
+  height: 3px;
+  margin: 36px auto;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.contact {
+  margin: 0;
+  color: var(--muted);
+}
+
+.contact a {
+  color: var(--accent-dark);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.contact a:hover,
+.contact a:focus-visible {
+  border-bottom-color: currentColor;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.site-footer {
+  padding: 24px clamp(20px, 5vw, 56px);
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.site-footer p { margin: 0; }
